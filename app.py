@@ -51,7 +51,7 @@ def delete(id):
         db.session.commit()
         return redirect('/')
     except:
-        return "There is an error on deleting the task"
+        return "There is an error"
 
 if __name__ == '__main__':
     app.run(debug=True)
